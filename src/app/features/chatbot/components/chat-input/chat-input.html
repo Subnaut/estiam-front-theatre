@@ -1,0 +1,19 @@
+<form class="input-bar" (ngSubmit)="submit()">
+  <input
+    class="input-bar__field"
+    type="text"
+    [(ngModel)]="text"
+    name="message"
+    placeholder="Écrivez votre message..."
+    [disabled]="!chatService.isInputEnabled()"
+    autocomplete="off"
+  />
+  <button
+    class="input-bar__send"
+    type="submit"
+    [disabled]="!chatService.isInputEnabled() || !text.trim()"
+    aria-label="Envoyer"
+  >
+    ➤
+  </button>
+</form>

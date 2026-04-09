@@ -1,0 +1,13 @@
+<div class="widget">
+  <div class="widget__header">
+    <span class="widget__title">🎭 Assistant Billetterie</span>
+  </div>
+
+  <app-chat-message-list />
+
+  @if (!chatService.hasMessages()) {
+    <app-chat-option-buttons />
+  }
+
+  <app-chat-input />
+</div>

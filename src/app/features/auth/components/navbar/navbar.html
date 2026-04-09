@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <a class="navbar__brand" routerLink="/">🎭 Salle de Spectacle</a>
+
+  <div class="navbar__actions">
+    @if (authService.isLoggedIn()) {
+      <span class="navbar__user">👤 {{ authService.user()?.name }}</span>
+      <button class="navbar__btn navbar__btn--outline" (click)="authService.logout()">
+        Se déconnecter
+      </button>
+    } @else {
+      <a class="navbar__btn navbar__btn--primary" routerLink="/connexion">
+        Se connecter
+      </a>
+    }
+  </div>
+</nav>

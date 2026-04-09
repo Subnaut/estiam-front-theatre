@@ -1,0 +1,45 @@
+<div class="login-page">
+  <div class="login-card">
+    <div class="login-card__header">
+      <span class="login-card__logo">🎭</span>
+      <h1 class="login-card__title">Connexion</h1>
+      <p class="login-card__subtitle">Accédez à votre espace billetterie</p>
+    </div>
+
+    <form class="login-card__form" (ngSubmit)="submit()">
+      @if (error()) {
+        <div class="login-card__error">{{ error() }}</div>
+      }
+
+      <div class="form-group">
+        <label for="email">Adresse e-mail</label>
+        <input
+          id="email"
+          type="email"
+          [(ngModel)]="email"
+          name="email"
+          placeholder="vous@exemple.fr"
+          required
+          autocomplete="email"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Mot de passe</label>
+        <input
+          id="password"
+          type="password"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="••••••••"
+          required
+          autocomplete="current-password"
+        />
+      </div>
+
+      <button class="login-card__btn" type="submit">Se connecter</button>
+    </form>
+
+    <a class="login-card__back" routerLink="/">← Retour à l'accueil</a>
+  </div>
+</div>

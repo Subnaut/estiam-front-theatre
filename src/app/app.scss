@@ -1,0 +1,22 @@
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &__content {
+    text-align: center;
+  }
+
+  &__title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #7c3aed;
+  }
+
+  &__subtitle {
+    font-size: 1.1rem;
+    color: #6b7280;
+  }
+}

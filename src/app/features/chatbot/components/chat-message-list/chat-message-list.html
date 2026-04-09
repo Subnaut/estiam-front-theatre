@@ -1,0 +1,11 @@
+<div class="message-list" #scrollContainer>
+  @for (msg of chatService.messages(); track msg.id) {
+    <app-chat-message [message]="msg" />
+  }
+
+  @if (chatService.isLoading()) {
+    <div class="message-list__typing">
+      <span></span><span></span><span></span>
+    </div>
+  }
+</div>

@@ -1,0 +1,26 @@
+.message {
+  max-width: 80%;
+  border-radius: 12px;
+  padding: 8px 12px;
+
+  &__content {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+  }
+
+  &--user {
+    align-self: flex-end;
+    background: #7c3aed;
+    color: #fff;
+    border-bottom-right-radius: 4px;
+  }
+
+  &--bot {
+    align-self: flex-start;
+    background: #f3f4f6;
+    color: #111827;
+    border-bottom-left-radius: 4px;
+  }
+}

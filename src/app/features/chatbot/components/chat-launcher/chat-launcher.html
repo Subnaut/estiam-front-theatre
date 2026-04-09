@@ -1,0 +1,11 @@
+@if (chatService.isOpen()) {
+  <app-chat-widget />
+}
+
+<button
+  class="fab"
+  (click)="chatService.toggleChat()"
+  [attr.aria-label]="chatService.isOpen() ? 'Fermer le chat' : 'Ouvrir le chat'"
+>
+  {{ chatService.isOpen() ? '✕' : '💬' }}
+</button>
